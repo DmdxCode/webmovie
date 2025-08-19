@@ -6,6 +6,13 @@ import App from './App';
 import reportWebVitals from './reportWebVitals';
 import './index.css';
 
+const cors = require("cors");
+App(
+  cors({
+    origin: "http://localhost:3000",
+     
+  })
+);
 const container = document.getElementById('root');
 const root = createRoot(container);
 
